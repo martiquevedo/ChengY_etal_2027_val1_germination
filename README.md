@@ -5,7 +5,7 @@ Bioinfo associated to ChengY et al. (2027)
 
 Running tittle:
 #### VAL1 establishes stage-specific ABA responsiveness during the Arabidopsis seed-to-seedling transition 
-#### Yajiao Cheng1, Marti Quevedo12, Benjamin J.M. Tremblay1, Minghui Liu1, Julia I. Qüesta1* 
+#### Yajiao Cheng1, Marti Quevedo12, Benjamin J.M. Tremblay13, Minghui Liu1, Julia I. Qüesta1* 
 
 * For correspondence: Julia I. Qüesta (julia.questa@cragenomica.es)
 
